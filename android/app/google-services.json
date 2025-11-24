@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "387001215152",
+    "project_id": "babaca-e5300",
+    "storage_bucket": "babaca-e5300.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:387001215152:android:0cb54b810da5464691b375",
+        "android_client_info": {
+          "package_name": "com.example.babaca"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC0dN8KC7SVAc3di7DTE6s3Diw0D-xoTqs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
